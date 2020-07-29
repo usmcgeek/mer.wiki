@@ -30,6 +30,12 @@ Following Sections are options:
 * Due to the resolution of the set, the Image Editor window view is currently odd and squished.
 * At this time, I recommend that you have the artwork already cropped to make it easier.  (Don't use a full card image and try to crop it)
 
+# Exporting Cards
+* You can easily export cards using the File - Export - Card Image / All Card Images options
+* The default format is PNG.
+* Cards will export at 750x1050 at 300dpi
+* It takes a minute to export multiple cards - if it says it is not responding, just wait.  It's still exporting and will finish and go back to normal when done.
+
 # Special Words
 * Typing words like "nazgul" or "dunadan" will automatically replace them with the correct formatting and characters
 
