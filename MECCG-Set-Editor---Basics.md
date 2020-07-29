@@ -13,7 +13,7 @@ Following Sections are options:
 * Challengedeck: Used to assign the Challenge Deck letter for Challenge Deck styles
 * Symbol: Sets the Rune in the lower right for Set Identification
 * Copyright: Set the value of the Copyright Line at the bottom of the card
-* Border Color: Choose the Card Frame Border Color (More options and custom color coming soon!)
+* Border Color: Choose the Card Frame Border Color from selection or specify a custom color.
 * Automatic Card Numbers: Places card numbers on the bottom right of the card.  Format is 001/100. Numbering is Automatic
 * Mark errors: Enable Spell Check filters and Auto-Replacement Scripts for Cards
 * Card language: Set the language dictionary for Spell Checking
