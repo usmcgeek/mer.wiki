@@ -1,5 +1,5 @@
 # Basics: Styles and Set Options
-There are two main styles at the moment: Remastered, and Challenge.
+There are three main styles at the moment: Remastered, Remastered Challenge, and Classic (Upscaled versions of the old templates - with minor improvements)
 
 Upon launching, check out the "Set Info" tab.  Here you will find a bunch of options.
 ![Set Info Tab](https://osdgeek.files.wordpress.com/2020/07/set_info_tab.png)
